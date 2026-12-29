@@ -35,3 +35,9 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Dirección corta y fija para el QR del flyer: nunca cambiarla.
+[[redirects]]
+  from = "/catalogo"
+  to = "/catalogo.html"
+  status = 200
